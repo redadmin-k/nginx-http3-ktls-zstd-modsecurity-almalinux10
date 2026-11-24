@@ -1,22 +1,24 @@
-2026-11-19 02:48:12,578 - Mock Version: 6.9
-2026-11-19 02:48:12,582 - Start(bootstrap): chroot init
-2026-11-19 02:48:12,596 - Start(bootstrap): cleaning package manager metadata
-2026-11-19 02:48:12,599 - Finish(bootstrap): cleaning package manager metadata
-2026-11-19 02:48:13,164 - Finish(bootstrap): chroot init
-2026-11-19 02:48:13,165 - Start: chroot init
-2026-11-19 02:48:13,175 - Start: cleaning package manager metadata
-2026-11-19 02:48:13,206 - Finish: cleaning package manager metadata
-2026-11-19 02:48:13,875 - Start: installing minimal buildroot with dnf
-2026-11-19 02:49:36,607 - Finish: installing minimal buildroot with dnf
-2026-11-19 02:49:36,852 - Start: creating root cache
-2026-11-19 02:49:38,642 - Finish: creating root cache
-2026-11-19 02:49:38,655 - Finish: chroot init
-2026-11-19 02:49:38,817 - Start: build phase for nginx-1.30.7-1.alma10.src.rpm
-2026-11-19 02:49:38,817 - Start: build setup for nginx-1.30.7-1.alma10.src.rpm
-2026-11-19 02:52:00,911 - Finish: build setup for nginx-1.30.7-1.alma10.src.rpm
-2026-11-19 02:52:00,911 - Start: rpmbuild nginx-1.30.7-1.alma10.src.rpm
-2026-11-19 02:52:00,913 - Start: Outputting list of installed packages
-2026-11-19 02:52:01,241 - Finish: Outputting list of installed packages
-2026-11-19 06:44:34,838 - Finish: rpmbuild nginx-1.30.7-1.alma10.src.rpm
-2026-11-19 06:44:35,412 - Finish: build phase for nginx-1.30.7-1.alma10.src.rpm
-2026-11-19 06:44:35,415 - Finish: run
+2026-11-24 23:24:17,861 - Mock Version: 6.9
+2026-11-24 23:24:17,867 - Start(bootstrap): chroot init
+2026-11-24 23:24:17,881 - Start(bootstrap): cleaning package manager metadata
+2026-11-24 23:24:17,886 - Finish(bootstrap): cleaning package manager metadata
+2026-11-24 23:24:18,626 - Finish(bootstrap): chroot init
+2026-11-24 23:24:18,628 - Start: chroot init
+2026-11-24 23:24:18,637 - Start: unpacking root cache
+2026-11-24 23:24:20,417 - Finish: unpacking root cache
+2026-11-24 23:24:20,420 - Start: cleaning package manager metadata
+2026-11-24 23:24:20,458 - Finish: cleaning package manager metadata
+2026-11-24 23:24:21,309 - Start: dnf4 update
+2026-11-24 23:31:30,284 - Start: creating root cache
+2026-11-24 23:31:32,661 - Finish: creating root cache
+2026-11-24 23:31:32,662 - Finish: dnf4 update
+2026-11-24 23:33:08,822 - Finish: chroot init
+2026-11-24 23:33:08,822 - Start: build phase for nginx-1.30.8-1.alma10.src.rpm
+2026-11-24 23:33:08,823 - Start: build setup for nginx-1.30.8-1.alma10.src.rpm
+2026-11-24 23:55:24,146 - Finish: build setup for nginx-1.30.8-1.alma10.src.rpm
+2026-11-24 23:55:24,147 - Start: rpmbuild nginx-1.30.8-1.alma10.src.rpm
+2026-11-24 23:55:24,148 - Start: Outputting list of installed packages
+2026-11-24 23:55:26,277 - Finish: Outputting list of installed packages
+2026-11-25 06:50:33,432 - Finish: rpmbuild nginx-1.30.8-1.alma10.src.rpm
+2026-11-25 06:50:33,961 - Finish: build phase for nginx-1.30.8-1.alma10.src.rpm
+2026-11-25 06:50:33,968 - Finish: run
