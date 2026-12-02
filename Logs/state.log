@@ -1,24 +1,22 @@
-2026-11-24 23:24:17,861 - Mock Version: 6.9
-2026-11-24 23:24:17,867 - Start(bootstrap): chroot init
-2026-11-24 23:24:17,881 - Start(bootstrap): cleaning package manager metadata
-2026-11-24 23:24:17,886 - Finish(bootstrap): cleaning package manager metadata
-2026-11-24 23:24:18,626 - Finish(bootstrap): chroot init
-2026-11-24 23:24:18,628 - Start: chroot init
-2026-11-24 23:24:18,637 - Start: unpacking root cache
-2026-11-24 23:24:20,417 - Finish: unpacking root cache
-2026-11-24 23:24:20,420 - Start: cleaning package manager metadata
-2026-11-24 23:24:20,458 - Finish: cleaning package manager metadata
-2026-11-24 23:24:21,309 - Start: dnf4 update
-2026-11-24 23:31:30,284 - Start: creating root cache
-2026-11-24 23:31:32,661 - Finish: creating root cache
-2026-11-24 23:31:32,662 - Finish: dnf4 update
-2026-11-24 23:33:08,822 - Finish: chroot init
-2026-11-24 23:33:08,822 - Start: build phase for nginx-1.30.8-1.alma10.src.rpm
-2026-11-24 23:33:08,823 - Start: build setup for nginx-1.30.8-1.alma10.src.rpm
-2026-11-24 23:55:24,146 - Finish: build setup for nginx-1.30.8-1.alma10.src.rpm
-2026-11-24 23:55:24,147 - Start: rpmbuild nginx-1.30.8-1.alma10.src.rpm
-2026-11-24 23:55:24,148 - Start: Outputting list of installed packages
-2026-11-24 23:55:26,277 - Finish: Outputting list of installed packages
-2026-11-25 06:50:33,432 - Finish: rpmbuild nginx-1.30.8-1.alma10.src.rpm
-2026-11-25 06:50:33,961 - Finish: build phase for nginx-1.30.8-1.alma10.src.rpm
-2026-11-25 06:50:33,968 - Finish: run
+2026-12-02 00:23:31,629 - Mock Version: 6.9
+2026-12-02 00:23:31,635 - Start(bootstrap): chroot init
+2026-12-02 00:23:31,699 - Start(bootstrap): cleaning package manager metadata
+2026-12-02 00:23:31,702 - Finish(bootstrap): cleaning package manager metadata
+2026-12-02 00:23:32,156 - Finish(bootstrap): chroot init
+2026-12-02 00:23:32,157 - Start: chroot init
+2026-12-02 00:23:32,164 - Start: unpacking root cache
+2026-12-02 00:23:33,228 - Finish: unpacking root cache
+2026-12-02 00:23:33,231 - Start: cleaning package manager metadata
+2026-12-02 00:23:33,247 - Finish: cleaning package manager metadata
+2026-12-02 00:23:33,952 - Start: dnf4 update
+2026-12-02 00:24:03,463 - Finish: dnf4 update
+2026-12-02 00:24:03,753 - Finish: chroot init
+2026-12-02 00:24:03,754 - Start: build phase for nginx-1.30.8-2.alma10.src.rpm
+2026-12-02 00:24:03,754 - Start: build setup for nginx-1.30.8-2.alma10.src.rpm
+2026-12-02 00:24:49,780 - Finish: build setup for nginx-1.30.8-2.alma10.src.rpm
+2026-12-02 00:24:49,780 - Start: rpmbuild nginx-1.30.8-2.alma10.src.rpm
+2026-12-02 00:24:49,782 - Start: Outputting list of installed packages
+2026-12-02 00:24:50,082 - Finish: Outputting list of installed packages
+2026-12-02 04:17:00,646 - Finish: rpmbuild nginx-1.30.8-2.alma10.src.rpm
+2026-12-02 04:17:01,223 - Finish: build phase for nginx-1.30.8-2.alma10.src.rpm
+2026-12-02 04:17:01,230 - Finish: run

@@ -32,7 +32,7 @@ DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/alma+epel-10-x86
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/alma+epel-10-x86_64-bootstrap/root/dev/shm
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/alma+epel-10-x86_64-bootstrap/root/dev/mapper
 DEBUG file_util.py:20:  created dir: /var/lib/mock/alma+epel-10-x86_64-bootstrap/root/dev/mapper
-DEBUG buildroot.py:904:  kernel version == 6.12.0-264.17.1.el10_3.x86_64
+DEBUG buildroot.py:904:  kernel version == 6.12.0-264.21.1.el10_3.x86_64
 DEBUG file_util.py:29:  touching file: /var/lib/mock/alma+epel-10-x86_64-bootstrap/root/etc/fstab
 DEBUG file_util.py:29:  touching file: /var/lib/mock/alma+epel-10-x86_64-bootstrap/root/etc/yum/yum.conf
 DEBUG file_util.py:29:  touching file: /var/lib/mock/alma+epel-10-x86_64-bootstrap/root/etc/dnf/dnf.conf
@@ -161,14 +161,14 @@ DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:636:  Executing command: ['/bin/free', '--human'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8'} and shell False
 DEBUG util.py:537:                 total        used        free      shared  buff/cache   available
-DEBUG util.py:537:  Mem:           3.6Gi       642Mi       1.8Gi        12Mi       1.4Gi       2.9Gi
+DEBUG util.py:537:  Mem:           3.6Gi       582Mi       1.7Gi        12Mi       1.5Gi       3.0Gi
 DEBUG util.py:537:  Swap:          3.9Gi          0B       3.9Gi
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:636:  Executing command: ['/bin/df', '-H', '-T', '/var/lib/mock/alma+epel-10-x86_64/root', '/var/cache/mock'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8'} and shell False
 DEBUG util.py:537:  Filesystem     Type  Size  Used Avail Use% Mounted on
-DEBUG util.py:537:  /dev/vda4      xfs    49G   12G   37G  25% /
-DEBUG util.py:537:  /dev/vda4      xfs    49G   12G   37G  25% /
+DEBUG util.py:537:  /dev/vda4      xfs    49G   13G   37G  25% /
+DEBUG util.py:537:  /dev/vda4      xfs    49G   13G   37G  25% /
 DEBUG util.py:688:  Child return code was: 0
 DEBUG buildroot.py:760:  create skeleton dirs
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/alma+epel-10-x86_64/root/var/lib/rpm
@@ -184,6 +184,7 @@ DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/alma+epel-10-x86
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/alma+epel-10-x86_64/root/etc/dnf
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/alma+epel-10-x86_64/root/etc/dnf/vars
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/alma+epel-10-x86_64/root/etc/yum.repos.d
+DEBUG file_util.py:20:  created dir: /var/lib/mock/alma+epel-10-x86_64/root/etc/yum.repos.d
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/alma+epel-10-x86_64/root/etc/yum
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/alma+epel-10-x86_64/root/proc
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/alma+epel-10-x86_64/root/sys
@@ -194,7 +195,7 @@ DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/alma+epel-10-x86
 DEBUG file_util.py:20:  created dir: /var/lib/mock/alma+epel-10-x86_64/root/dev/shm
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/alma+epel-10-x86_64/root/dev/mapper
 DEBUG file_util.py:20:  created dir: /var/lib/mock/alma+epel-10-x86_64/root/dev/mapper
-DEBUG buildroot.py:904:  kernel version == 6.12.0-264.17.1.el10_3.x86_64
+DEBUG buildroot.py:904:  kernel version == 6.12.0-264.21.1.el10_3.x86_64
 DEBUG file_util.py:29:  touching file: /var/lib/mock/alma+epel-10-x86_64/root/etc/fstab
 DEBUG file_util.py:29:  touching file: /var/lib/mock/alma+epel-10-x86_64/root/etc/yum/yum.conf
 DEBUG file_util.py:29:  touching file: /var/lib/mock/alma+epel-10-x86_64/root/etc/dnf/dnf.conf
@@ -233,7 +234,7 @@ DEBUG util.py:688:  Child return code was: 0
 DEBUG file_util.py:29:  touching file: /var/lib/mock/alma+epel-10-x86_64/root/etc/resolv.conf
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args None
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '0a12311d2c0945aebd42aaacdef3dc68', '-D', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root', '-a', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/sh', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=LANG=C.UTF-8', 'rpm', '-q', 'rpm', 'rpm-sequoia', 'python3-dnf', 'python3-dnf-plugins-core', 'yum', 'yum-utils', 'dnf5', 'dnf5-plugins'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', 'c6cbe0d0ab5e4309a91a95cf92c4168b', '-D', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root', '-a', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/sh', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=LANG=C.UTF-8', 'rpm', '-q', 'rpm', 'rpm-sequoia', 'python3-dnf', 'python3-dnf-plugins-core', 'yum', 'yum-utils', 'dnf5', 'dnf5-plugins'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:537:  rpm-4.19.1.1-23.el10.alma.1.x86_64
 DEBUG util.py:537:  rpm-sequoia-1.10.1.1-2.el10.x86_64
 DEBUG util.py:537:  python3-dnf-4.20.0-22.el10_2.alma.1.noarch
@@ -262,7 +263,7 @@ DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'remount,priva
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '2f5955c3dae44bd1b699cbf20072021b', '-D', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/alma+epel-10-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', 'ebd91176cb5e4619af0371610bb28ff7', '-D', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/alma+epel-10-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:537:  gpg-pubkey-c2a1e572-668fe8ef
 DEBUG util.py:537:  gpg-pubkey-e37ed158-65785fa9
 DEBUG util.py:537:  libgcc-14.4.1-5.el10_3.alma.3.x86_64
@@ -371,7 +372,6 @@ DEBUG util.py:537:  bzip2-1.0.8-25.el10.x86_64
 DEBUG util.py:537:  sqlite-libs-3.46.1-6.el10_2.x86_64
 DEBUG util.py:537:  rpm-libs-4.19.1.1-29.el10_3.alma.1.x86_64
 DEBUG util.py:537:  ed-1.20-5.el10.x86_64
-DEBUG util.py:537:  patch-2.7.6-26.el10.x86_64
 DEBUG util.py:537:  elfutils-default-yama-scope-0.195-1.el10.noarch
 DEBUG util.py:537:  cpio-2.15-3.el10.x86_64
 DEBUG util.py:537:  diffutils-3.10-8.el10.x86_64
@@ -387,9 +387,7 @@ DEBUG util.py:537:  libpkgconf-2.1.0-3.el10.x86_64
 DEBUG util.py:537:  pkgconf-2.1.0-3.el10.x86_64
 DEBUG util.py:537:  pkgconf-pkg-config-2.1.0-3.el10.x86_64
 DEBUG util.py:537:  libverto-0.3.2-10.el10.x86_64
-DEBUG util.py:537:  krb5-libs-1.21.3-11.el10.x86_64
 DEBUG util.py:537:  libssh-0.12.2-2.el10.x86_64
-DEBUG util.py:537:  libcurl-8.12.1-6.el10.x86_64
 DEBUG util.py:537:  elfutils-libs-0.195-1.el10.x86_64
 DEBUG util.py:537:  elfutils-debuginfod-client-0.195-1.el10.x86_64
 DEBUG util.py:537:  binutils-gold-2.41-66.el10_3.alma.1.x86_64
@@ -398,7 +396,6 @@ DEBUG util.py:537:  elfutils-0.195-1.el10.x86_64
 DEBUG util.py:537:  gdb-minimal-17.2-4.el10_3.x86_64
 DEBUG util.py:537:  debugedit-5.3-2.el10.x86_64
 DEBUG util.py:537:  rpm-build-libs-4.19.1.1-29.el10_3.alma.1.x86_64
-DEBUG util.py:537:  curl-8.12.1-6.el10.x86_64
 DEBUG util.py:537:  rpm-4.19.1.1-29.el10_3.alma.1.x86_64
 DEBUG util.py:537:  efi-srpm-macros-6-8.el10.alma.2.noarch
 DEBUG util.py:537:  lua-srpm-macros-1-15.el10.noarch
@@ -415,6 +412,10 @@ DEBUG util.py:537:  util-linux-2.40.2-24.el10_3.24.x86_64
 DEBUG util.py:537:  authselect-1.5.3-1.el10.x86_64
 DEBUG util.py:537:  which-2.21-44.el10_0.x86_64
 DEBUG util.py:537:  info-7.1-6.el10.x86_64
+DEBUG util.py:537:  krb5-libs-1.21.3-11.el10_3.2.x86_64
+DEBUG util.py:537:  libcurl-8.12.1-9.el10_3.x86_64
+DEBUG util.py:537:  curl-8.12.1-9.el10_3.x86_64
+DEBUG util.py:537:  patch-2.7.6-26.el10_3.1.x86_64
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:200:  kill orphans in chroot /var/lib/mock/alma+epel-10-x86_64/root
 DEBUG util.py:200:  kill orphans in chroot /var/lib/mock/alma+epel-10-x86_64-bootstrap/root/var/lib/mock/alma+epel-10-x86_64/root
@@ -469,55 +470,21 @@ DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/alma+epel-10-x86
 DEBUG package_manager.py:296:  ['/usr/bin/dnf-3', '--installroot', '/var/lib/mock/alma+epel-10-x86_64/root/', '-y', '--releasever', '10', '--setopt=deltarpm=False', '--setopt=allow_vendor_change=yes', '--allowerasing', '--disableplugin=local', '--disableplugin=spacewalk', '--disableplugin=versionlock', 'update']
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '5ceb500d9b3848adbe2e3f428fee61f1', '-D', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/var/lib/mock/alma+epel-10-x86_64/root/installation-homedir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '--setenv=LC_MESSAGES=C.UTF-8', '/usr/bin/dnf-3', '--installroot', '/var/lib/mock/alma+epel-10-x86_64/root/', '-y', '--releasever', '10', '--setopt=deltarpm=False', '--setopt=allow_vendor_change=yes', '--allowerasing', '--disableplugin=local', '--disableplugin=spacewalk', '--disableplugin=versionlock', 'update'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/var/lib/mock/alma+epel-10-x86_64/root/installation-homedir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'LC_MESSAGES': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '157f1696f603421db9b430d759764c4d', '-D', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/var/lib/mock/alma+epel-10-x86_64/root/installation-homedir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '--setenv=LC_MESSAGES=C.UTF-8', '/usr/bin/dnf-3', '--installroot', '/var/lib/mock/alma+epel-10-x86_64/root/', '-y', '--releasever', '10', '--setopt=deltarpm=False', '--setopt=allow_vendor_change=yes', '--allowerasing', '--disableplugin=local', '--disableplugin=spacewalk', '--disableplugin=versionlock', 'update'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/var/lib/mock/alma+epel-10-x86_64/root/installation-homedir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'LC_MESSAGES': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:535:  No matches found for the following disable plugin patterns: local, spacewalk, versionlock
-DEBUG util.py:537:  AlmaLinux 10 - BaseOS                                                                                                                                        632  B/s | 3.8 kB     00:06    
-DEBUG util.py:537:  AlmaLinux 10 - BaseOS                                                                                                                                         42 kB/s | 7.8 MB     03:12    
-DEBUG util.py:537:  AlmaLinux 10 - AppStream                                                                                                                                     3.5 kB/s | 3.8 kB     00:01    
-DEBUG util.py:537:  AlmaLinux 10 - AppStream                                                                                                                                     612 kB/s | 2.2 MB     00:03    
-DEBUG util.py:537:  AlmaLinux 10 - CRB                                                                                                                                           3.8 kB/s | 3.8 kB     00:00    
-DEBUG util.py:537:  AlmaLinux 10 - CRB                                                                                                                                           245 kB/s | 537 kB     00:02    
-DEBUG util.py:537:  AlmaLinux 10 - Extras                                                                                                                                        2.8 kB/s | 3.3 kB     00:01    
-DEBUG util.py:537:  Extra Packages for Enterprise Linux 10 - x86_64                                                                                                              5.8 kB/s | 7.8 kB     00:01    
-DEBUG util.py:537:  Extra Packages for Enterprise Linux 10 - x86_64                                                                                                              197 kB/s | 7.3 MB     00:37    
-DEBUG util.py:537:  mock-localrepo                                                                                                                                               694 kB/s | 1.5 kB     00:00    
+DEBUG util.py:537:  AlmaLinux 10 - BaseOS                                                                                                                                        3.6 kB/s | 3.8 kB     00:01    
+DEBUG util.py:537:  AlmaLinux 10 - BaseOS                                                                                                                                        2.6 MB/s | 9.0 MB     00:03    
+DEBUG util.py:537:  AlmaLinux 10 - AppStream                                                                                                                                     3.2 kB/s | 3.8 kB     00:01    
+DEBUG util.py:537:  AlmaLinux 10 - AppStream                                                                                                                                     517 kB/s | 2.3 MB     00:04    
+DEBUG util.py:537:  AlmaLinux 10 - CRB                                                                                                                                           1.6 kB/s | 3.8 kB     00:02    
+DEBUG util.py:537:  AlmaLinux 10 - CRB                                                                                                                                           392 kB/s | 545 kB     00:01    
+DEBUG util.py:537:  AlmaLinux 10 - Extras                                                                                                                                        2.7 kB/s | 3.3 kB     00:01    
+DEBUG util.py:537:  AlmaLinux 10 - Extras                                                                                                                                         12 kB/s |  16 kB     00:01    
+DEBUG util.py:537:  Extra Packages for Enterprise Linux 10 - x86_64                                                                                                              7.8 kB/s | 8.3 kB     00:01    
+DEBUG util.py:537:  Extra Packages for Enterprise Linux 10 - x86_64                                                                                                              1.4 MB/s | 7.3 MB     00:05    
+DEBUG util.py:537:  mock-localrepo                                                                                                                                               1.3 MB/s | 1.5 kB     00:00    
 DEBUG util.py:537:  Dependencies resolved.
-DEBUG util.py:537:  =============================================================================================================================================================================================
-DEBUG util.py:537:   Package                                     Architecture                             Version                                              Repository                                   Size
-DEBUG util.py:537:  =============================================================================================================================================================================================
-DEBUG util.py:537:  Upgrading:
-DEBUG util.py:537:   curl                                        x86_64                                   8.12.1-9.el10_3                                      baseos                                      218 k
-DEBUG util.py:537:   krb5-libs                                   x86_64                                   1.21.3-11.el10_3.2                                   baseos                                      764 k
-DEBUG util.py:537:   libcurl                                     x86_64                                   8.12.1-9.el10_3                                      baseos                                      370 k
-DEBUG util.py:537:   patch                                       x86_64                                   2.7.6-26.el10_3.1                                    appstream                                   128 k
-DEBUG util.py:537:  Transaction Summary
-DEBUG util.py:537:  =============================================================================================================================================================================================
-DEBUG util.py:537:  Upgrade  4 Packages
-DEBUG util.py:537:  Total download size: 1.4 M
-DEBUG util.py:537:  Downloading Packages:
-DEBUG util.py:537:  (1/4): curl-8.12.1-9.el10_3.x86_64.rpm                                                                                                                       200 kB/s | 218 kB     00:01    
-DEBUG util.py:537:  (2/4): libcurl-8.12.1-9.el10_3.x86_64.rpm                                                                                                                    234 kB/s | 370 kB     00:01    
-DEBUG util.py:537:  (3/4): patch-2.7.6-26.el10_3.1.x86_64.rpm                                                                                                                    138 kB/s | 128 kB     00:00    
-DEBUG util.py:537:  (4/4): krb5-libs-1.21.3-11.el10_3.2.x86_64.rpm                                                                                                               244 kB/s | 764 kB     00:03    
-DEBUG util.py:537:  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-DEBUG util.py:537:  Total                                                                                                                                                        280 kB/s | 1.4 MB     00:05     
-DEBUG util.py:537:  Running transaction check
-DEBUG util.py:537:  Transaction check succeeded.
-DEBUG util.py:537:  Running transaction test
-DEBUG util.py:537:  Transaction test succeeded.
-DEBUG util.py:537:  Running transaction
-DEBUG util.py:537:    Preparing        :                                                                                                                                                                     1/1 
-DEBUG util.py:537:    Upgrading        : krb5-libs-1.21.3-11.el10_3.2.x86_64                                                                                                                                 1/8 
-DEBUG util.py:537:    Upgrading        : libcurl-8.12.1-9.el10_3.x86_64                                                                                                                                      2/8 
-DEBUG util.py:537:    Upgrading        : curl-8.12.1-9.el10_3.x86_64                                                                                                                                         3/8 
-DEBUG util.py:537:    Upgrading        : patch-2.7.6-26.el10_3.1.x86_64                                                                                                                                      4/8 
-DEBUG util.py:537:    Cleanup          : curl-8.12.1-6.el10.x86_64                                                                                                                                           5/8 
-DEBUG util.py:537:    Cleanup          : libcurl-8.12.1-6.el10.x86_64                                                                                                                                        6/8 
-DEBUG util.py:537:    Cleanup          : krb5-libs-1.21.3-11.el10.x86_64                                                                                                                                     7/8 
-DEBUG util.py:537:    Cleanup          : patch-2.7.6-26.el10.x86_64                                                                                                                                          8/8 
-DEBUG util.py:537:    Running scriptlet: patch-2.7.6-26.el10.x86_64                                                                                                                                          8/8 
-DEBUG util.py:537:  Upgraded:
-DEBUG util.py:537:    curl-8.12.1-9.el10_3.x86_64                krb5-libs-1.21.3-11.el10_3.2.x86_64                libcurl-8.12.1-9.el10_3.x86_64                patch-2.7.6-26.el10_3.1.x86_64               
+DEBUG util.py:537:  Nothing to do.
 DEBUG util.py:537:  Complete!
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:200:  kill orphans in chroot /var/lib/mock/alma+epel-10-x86_64/root
@@ -559,7 +526,7 @@ DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'remount,priva
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', 'b6839813cf644ec989d6177302096fee', '-D', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/alma+epel-10-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', 'c6077cea22c049ad9a5f3b585499a135', '-D', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/alma+epel-10-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:537:  gpg-pubkey-c2a1e572-668fe8ef
 DEBUG util.py:537:  gpg-pubkey-e37ed158-65785fa9
 DEBUG util.py:537:  libgcc-14.4.1-5.el10_3.alma.3.x86_64
@@ -720,17 +687,6 @@ DEBUG util.py:636:  Executing command: ['/bin/umount', '-n', '-l', '/var/lib/moc
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:636:  Executing command: ['/bin/umount', '-n', '-l', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root/var/lib/mock/alma+epel-10-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8'} and shell False
-DEBUG util.py:688:  Child return code was: 0
-INFO buildroot.py:372:  Calling postupdate hooks because there are new/updated packages:
-krb5-libs-1.21.3-11.el10_3.2.x86_64
-curl-8.12.1-9.el10_3.x86_64
-patch-2.7.6-26.el10_3.1.x86_64
-libcurl-8.12.1-9.el10_3.x86_64
-DEBUG util.py:717:  child environment: None
-DEBUG util.py:636:  Executing command: ['sync'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8'} and shell False
-DEBUG util.py:688:  Child return code was: 0
-DEBUG util.py:717:  child environment: None
-DEBUG util.py:636:  Executing command: ['/bin/tar', '--one-file-system', '--exclude-caches', '--exclude-caches-under', '--use-compress-program', 'pigz', '-cf', '/var/cache/mock/alma+epel-10-x86_64/root_cache/cache.tar.gz', '-C', '/var/lib/mock/alma+epel-10-x86_64/root', '--exclude=./proc', '--exclude=./sys', '--exclude=./dev', '--exclude=./tmp/ccache', '--exclude=./var/cache/yum', '--exclude=./var/cache/dnf', '--exclude=./var/log', '--exclude=.//proc', '--exclude=.//proc', '--exclude=.//sys', '--exclude=.//sys', '--exclude=.//dev/shm', '--exclude=.//dev/pts', '--exclude=.//var/cache/yum', '--exclude=.//var/cache/dnf', '--exclude=.//root/mock-localrepo', '.'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8'} and shell False
 DEBUG util.py:688:  Child return code was: 0
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/alma+epel-10-x86_64/root/builddir/build
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/alma+epel-10-x86_64/root/builddir/build/RPMS
@@ -773,13 +729,13 @@ DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'bind', '/root
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--bind=/dev/btrfs-control', '--bind=/dev/mapper/control', '--bind=/dev/fuse', '--bind=/dev/loop-control', '--bind=/dev/loop0', '--bind=/dev/loop1', '--bind=/dev/loop2', '--bind=/dev/loop3', '--bind=/dev/loop4', '--bind=/dev/loop5', '--bind=/dev/loop6', '--bind=/dev/loop7', '--bind=/dev/loop8', '--bind=/dev/loop9', '--bind=/dev/loop10', '--bind=/dev/loop11', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '7b071f21ec1f4ebc96b400ae0351b15d', '-D', '/var/lib/mock/alma+epel-10-x86_64/root', '-a', '-u', 'mockbuild', '--capability=cap_ipc_lock', '--bind=/dev/btrfs-control', '--bind=/dev/mapper/control', '--bind=/dev/fuse', '--bind=/dev/loop-control', '--bind=/dev/loop0', '--bind=/dev/loop1', '--bind=/dev/loop2', '--bind=/dev/loop3', '--bind=/dev/loop4', '--bind=/dev/loop5', '--bind=/dev/loop6', '--bind=/dev/loop7', '--bind=/dev/loop8', '--bind=/dev/loop9', '--bind=/dev/loop10', '--bind=/dev/loop11', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-Uvh', '--nodeps', '/builddir/build/originals/nginx-1.30.8-1.alma10.src.rpm'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '268d47e6ba7c430ca846eec4de8d3f95', '-D', '/var/lib/mock/alma+epel-10-x86_64/root', '-a', '-u', 'mockbuild', '--capability=cap_ipc_lock', '--bind=/dev/btrfs-control', '--bind=/dev/mapper/control', '--bind=/dev/fuse', '--bind=/dev/loop-control', '--bind=/dev/loop0', '--bind=/dev/loop1', '--bind=/dev/loop2', '--bind=/dev/loop3', '--bind=/dev/loop4', '--bind=/dev/loop5', '--bind=/dev/loop6', '--bind=/dev/loop7', '--bind=/dev/loop8', '--bind=/dev/loop9', '--bind=/dev/loop10', '--bind=/dev/loop11', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-Uvh', '--nodeps', '/builddir/build/originals/nginx-1.30.8-2.alma10.src.rpm'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:537:  Updating / installing...
-DEBUG util.py:537:  nginx-2:1.30.8-1.alma10               ########################################
+DEBUG util.py:537:  nginx-2:1.30.8-2.alma10               ########################################
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--bind=/dev/btrfs-control', '--bind=/dev/mapper/control', '--bind=/dev/fuse', '--bind=/dev/loop-control', '--bind=/dev/loop0', '--bind=/dev/loop1', '--bind=/dev/loop2', '--bind=/dev/loop3', '--bind=/dev/loop4', '--bind=/dev/loop5', '--bind=/dev/loop6', '--bind=/dev/loop7', '--bind=/dev/loop8', '--bind=/dev/loop9', '--bind=/dev/loop10', '--bind=/dev/loop11', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', 'dc308d3e6c3c4508aa01484a20bb6f60', '-D', '/var/lib/mock/alma+epel-10-x86_64/root', '-a', '-u', 'mockbuild', '--capability=cap_ipc_lock', '--bind=/dev/btrfs-control', '--bind=/dev/mapper/control', '--bind=/dev/fuse', '--bind=/dev/loop-control', '--bind=/dev/loop0', '--bind=/dev/loop1', '--bind=/dev/loop2', '--bind=/dev/loop3', '--bind=/dev/loop4', '--bind=/dev/loop5', '--bind=/dev/loop6', '--bind=/dev/loop7', '--bind=/dev/loop8', '--bind=/dev/loop9', '--bind=/dev/loop10', '--bind=/dev/loop11', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qpl', '/builddir/build/originals/nginx-1.30.8-1.alma10.src.rpm'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '07637e9c42ba4b85a4a7841a07b8f293', '-D', '/var/lib/mock/alma+epel-10-x86_64/root', '-a', '-u', 'mockbuild', '--capability=cap_ipc_lock', '--bind=/dev/btrfs-control', '--bind=/dev/mapper/control', '--bind=/dev/fuse', '--bind=/dev/loop-control', '--bind=/dev/loop0', '--bind=/dev/loop1', '--bind=/dev/loop2', '--bind=/dev/loop3', '--bind=/dev/loop4', '--bind=/dev/loop5', '--bind=/dev/loop6', '--bind=/dev/loop7', '--bind=/dev/loop8', '--bind=/dev/loop9', '--bind=/dev/loop10', '--bind=/dev/loop11', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qpl', '/builddir/build/originals/nginx-1.30.8-2.alma10.src.rpm'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:537:  0.1.1.tar.gz
 DEBUG util.py:537:  logrotate
 DEBUG util.py:537:  nginx-1.30.8.tar.gz
@@ -792,7 +748,7 @@ DEBUG util.py:537:  nginx.service
 DEBUG util.py:537:  nginx.spec
 DEBUG util.py:537:  nginx.suse.logrotate
 DEBUG util.py:537:  nginx.upgrade.sh
-DEBUG util.py:537:  openssl-3.5.9.tar.gz
+DEBUG util.py:537:  openssl-3.5.10.tar.gz
 DEBUG util.py:537:  v1.0.4.tar.gz
 DEBUG util.py:688:  Child return code was: 0
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/alma+epel-10-x86_64-bootstrap/root/var/lib/mock/alma+epel-10-x86_64/root
@@ -808,7 +764,7 @@ DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'remount,priva
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', 'be94f20e5d184a65bc4dfc5e7d4383db', '-D', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/alma+epel-10-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '0909af123d5b45298ca77d3534f545a3', '-D', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/alma+epel-10-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:537:  gpg-pubkey-c2a1e572-668fe8ef
 DEBUG util.py:537:  gpg-pubkey-e37ed158-65785fa9
 DEBUG util.py:537:  libgcc-14.4.1-5.el10_3.alma.3.x86_64
@@ -972,7 +928,7 @@ DEBUG util.py:636:  Executing command: ['/bin/umount', '-n', '-l', '/var/lib/moc
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--bind=/dev/btrfs-control', '--bind=/dev/mapper/control', '--bind=/dev/fuse', '--bind=/dev/loop-control', '--bind=/dev/loop0', '--bind=/dev/loop1', '--bind=/dev/loop2', '--bind=/dev/loop3', '--bind=/dev/loop4', '--bind=/dev/loop5', '--bind=/dev/loop6', '--bind=/dev/loop7', '--bind=/dev/loop8', '--bind=/dev/loop9', '--bind=/dev/loop10', '--bind=/dev/loop11', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '27e92f889d6a411c8894380d15f3c0da', '-D', '/var/lib/mock/alma+epel-10-x86_64/root', '-a', '--capability=cap_ipc_lock', '--bind=/dev/btrfs-control', '--bind=/dev/mapper/control', '--bind=/dev/fuse', '--bind=/dev/loop-control', '--bind=/dev/loop0', '--bind=/dev/loop1', '--bind=/dev/loop2', '--bind=/dev/loop3', '--bind=/dev/loop4', '--bind=/dev/loop5', '--bind=/dev/loop6', '--bind=/dev/loop7', '--bind=/dev/loop8', '--bind=/dev/loop9', '--bind=/dev/loop10', '--bind=/dev/loop11', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/sh', '-c', 'rpmbuild --help'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', 'ae82b5801a1d4a1e9be431f69d995241', '-D', '/var/lib/mock/alma+epel-10-x86_64/root', '-a', '--capability=cap_ipc_lock', '--bind=/dev/btrfs-control', '--bind=/dev/mapper/control', '--bind=/dev/fuse', '--bind=/dev/loop-control', '--bind=/dev/loop0', '--bind=/dev/loop1', '--bind=/dev/loop2', '--bind=/dev/loop3', '--bind=/dev/loop4', '--bind=/dev/loop5', '--bind=/dev/loop6', '--bind=/dev/loop7', '--bind=/dev/loop8', '--bind=/dev/loop9', '--bind=/dev/loop10', '--bind=/dev/loop11', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/sh', '-c', 'rpmbuild --help'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:537:  Usage: rpmbuild [OPTION...]
 DEBUG util.py:537:  Build options with [ <specfile> | <tarball> | <source package> ]:
 DEBUG util.py:537:        -bp                        build through %prep (unpack sources and apply
@@ -1115,17 +1071,17 @@ DEBUG util.py:717:  child environment: None
 DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'remount,private,rbind', '--target', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root/var/lib/mock/alma+epel-10-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8'} and shell False
 DEBUG util.py:688:  Child return code was: 0
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/alma+epel-10-x86_64/root/installation-homedir
-DEBUG package_manager.py:296:  ['/usr/bin/dnf-3', 'builddep', '--installroot', '/var/lib/mock/alma+epel-10-x86_64/root/', '--releasever', '10', '--setopt=deltarpm=False', '--setopt=allow_vendor_change=yes', '--allowerasing', '--disableplugin=local', '--disableplugin=spacewalk', '--disableplugin=versionlock', '/var/lib/mock/alma+epel-10-x86_64/root//builddir/build/SRPMS/nginx-1.30.8-1.alma10.src.rpm']
+DEBUG package_manager.py:296:  ['/usr/bin/dnf-3', 'builddep', '--installroot', '/var/lib/mock/alma+epel-10-x86_64/root/', '--releasever', '10', '--setopt=deltarpm=False', '--setopt=allow_vendor_change=yes', '--allowerasing', '--disableplugin=local', '--disableplugin=spacewalk', '--disableplugin=versionlock', '/var/lib/mock/alma+epel-10-x86_64/root//builddir/build/SRPMS/nginx-1.30.8-2.alma10.src.rpm']
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '2f771bd5457c40879738f4ee36475121', '-D', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/var/lib/mock/alma+epel-10-x86_64/root/installation-homedir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '--setenv=LC_MESSAGES=C.UTF-8', '/usr/bin/dnf-3', 'builddep', '--installroot', '/var/lib/mock/alma+epel-10-x86_64/root/', '--releasever', '10', '--setopt=deltarpm=False', '--setopt=allow_vendor_change=yes', '--allowerasing', '--disableplugin=local', '--disableplugin=spacewalk', '--disableplugin=versionlock', '/var/lib/mock/alma+epel-10-x86_64/root//builddir/build/SRPMS/nginx-1.30.8-1.alma10.src.rpm'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/var/lib/mock/alma+epel-10-x86_64/root/installation-homedir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'LC_MESSAGES': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '7cec62067e1f4cadae1fe01856cd074e', '-D', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/var/lib/mock/alma+epel-10-x86_64/root/installation-homedir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '--setenv=LC_MESSAGES=C.UTF-8', '/usr/bin/dnf-3', 'builddep', '--installroot', '/var/lib/mock/alma+epel-10-x86_64/root/', '--releasever', '10', '--setopt=deltarpm=False', '--setopt=allow_vendor_change=yes', '--allowerasing', '--disableplugin=local', '--disableplugin=spacewalk', '--disableplugin=versionlock', '/var/lib/mock/alma+epel-10-x86_64/root//builddir/build/SRPMS/nginx-1.30.8-2.alma10.src.rpm'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/var/lib/mock/alma+epel-10-x86_64/root/installation-homedir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'LC_MESSAGES': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:535:  No matches found for the following disable plugin patterns: local, spacewalk, versionlock
-DEBUG util.py:537:  AlmaLinux 10 - BaseOS                                                                                                                                        1.9 kB/s | 3.8 kB     00:01    
-DEBUG util.py:537:  AlmaLinux 10 - AppStream                                                                                                                                     2.0 kB/s | 3.8 kB     00:01    
-DEBUG util.py:537:  AlmaLinux 10 - CRB                                                                                                                                           2.2 kB/s | 3.8 kB     00:01    
-DEBUG util.py:537:  AlmaLinux 10 - Extras                                                                                                                                        2.1 kB/s | 3.3 kB     00:01    
-DEBUG util.py:537:  Extra Packages for Enterprise Linux 10 - x86_64                                                                                                              6.9 kB/s | 7.8 kB     00:01    
-DEBUG util.py:537:  mock-localrepo                                                                                                                                               1.4 MB/s | 1.5 kB     00:00    
+DEBUG util.py:537:  AlmaLinux 10 - BaseOS                                                                                                                                        3.0 kB/s | 3.8 kB     00:01    
+DEBUG util.py:537:  AlmaLinux 10 - AppStream                                                                                                                                     3.5 kB/s | 3.8 kB     00:01    
+DEBUG util.py:537:  AlmaLinux 10 - CRB                                                                                                                                           3.0 kB/s | 3.8 kB     00:01    
+DEBUG util.py:537:  AlmaLinux 10 - Extras                                                                                                                                        2.7 kB/s | 3.3 kB     00:01    
+DEBUG util.py:537:  Extra Packages for Enterprise Linux 10 - x86_64                                                                                                               22 kB/s | 8.3 kB     00:00    
+DEBUG util.py:537:  mock-localrepo                                                                                                                                               1.5 MB/s | 1.5 kB     00:00    
 DEBUG util.py:537:  Package pkgconf-pkg-config-2.1.0-3.el10.x86_64 is already installed.
 DEBUG util.py:537:  Dependencies resolved.
 DEBUG util.py:537:  =============================================================================================================================================================================================
@@ -1155,7 +1111,7 @@ DEBUG util.py:537:   glibc-devel                                            x86_
 DEBUG util.py:537:   gnupg2                                                 x86_64                           2.4.5-5.el10                                         baseos                                   2.7 M
 DEBUG util.py:537:   gnutls                                                 x86_64                           3.8.10-5.el10_2                                      baseos                                   1.6 M
 DEBUG util.py:537:   groff-base                                             x86_64                           1.23.0-10.el10                                       baseos                                   1.1 M
-DEBUG util.py:537:   kernel-headers                                         x86_64                           6.12.0-264.20.1.el10_3                               appstream                                3.4 M
+DEBUG util.py:537:   kernel-headers                                         x86_64                           6.12.0-264.21.1.el10_3                               appstream                                3.4 M
 DEBUG util.py:537:   libassuan                                              x86_64                           2.5.6-6.el10                                         baseos                                    67 k
 DEBUG util.py:537:   libgcrypt                                              x86_64                           1.11.0-7.el10_2                                      baseos                                   587 k
 DEBUG util.py:537:   libgpg-error                                           x86_64                           1.50-2.el10                                          baseos                                   239 k
@@ -1402,12 +1358,13 @@ DEBUG util.py:537:  Transaction Summary
 DEBUG util.py:537:  =============================================================================================================================================================================================
 DEBUG util.py:537:  Install  265 Packages
 DEBUG util.py:537:  Total size: 127 M
-DEBUG util.py:537:  Total download size: 3.5 M
+DEBUG util.py:537:  Total download size: 3.4 M
 DEBUG util.py:537:  Installed size: 381 M
 DEBUG util.py:537:  Downloading Packages:
 DEBUG util.py:537:  [SKIPPED] dbus-1.14.10-6.el10.x86_64.rpm: Already downloaded                                                                                                                                
 DEBUG util.py:537:  [SKIPPED] dbus-broker-36-5.el10_3.x86_64.rpm: Already downloaded                                                                                                                            
 DEBUG util.py:537:  [SKIPPED] dbus-common-1.14.10-6.el10.noarch.rpm: Already downloaded                                                                                                                         
+DEBUG util.py:537:  [SKIPPED] expat-2.7.3-2.el10_3.8.x86_64.rpm: Already downloaded                                                                                                                             
 DEBUG util.py:537:  [SKIPPED] gnupg2-2.4.5-5.el10.x86_64.rpm: Already downloaded                                                                                                                                
 DEBUG util.py:537:  [SKIPPED] gnutls-3.8.10-5.el10_2.x86_64.rpm: Already downloaded                                                                                                                             
 DEBUG util.py:537:  [SKIPPED] groff-base-1.23.0-10.el10.x86_64.rpm: Already downloaded                                                                                                                          
@@ -1666,10 +1623,9 @@ DEBUG util.py:537:  [SKIPPED] perl-vmsish-1.04-515.el10_2.noarch.rpm: Already do
 DEBUG util.py:537:  [SKIPPED] systemtap-sdt-devel-5.5-2.el10.x86_64.rpm: Already downloaded                                                                                                                     
 DEBUG util.py:537:  [SKIPPED] systemtap-sdt-dtrace-5.5-2.el10.x86_64.rpm: Already downloaded                                                                                                                    
 DEBUG util.py:537:  [SKIPPED] zlib-ng-compat-devel-2.2.3-3.el10_1.x86_64.rpm: Already downloaded                                                                                                                
-DEBUG util.py:537:  (262/263): expat-2.7.3-2.el10_3.8.x86_64.rpm                                                                                                                 232 kB/s | 125 kB     00:00    
-DEBUG util.py:537:  (263/263): kernel-headers-6.12.0-264.20.1.el10_3.x86_64.rpm                                                                                                  778 kB/s | 3.4 MB     00:04    
+DEBUG util.py:537:  (263/263): kernel-headers-6.12.0-264.21.1.el10_3.x86_64.rpm                                                                                                  3.8 MB/s | 3.4 MB     00:00    
 DEBUG util.py:537:  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-DEBUG util.py:537:  Total                                                                                                                                                        486 kB/s | 3.5 MB     00:07     
+DEBUG util.py:537:  Total                                                                                                                                                        2.0 MB/s | 3.4 MB     00:01     
 DEBUG util.py:537:  Running transaction check
 DEBUG util.py:537:  Transaction check succeeded.
 DEBUG util.py:537:  Running transaction test
@@ -1688,7 +1644,7 @@ DEBUG util.py:537:    Installing       : yajl-2.1.0-25.el10.x86_64              
 DEBUG util.py:537:    Installing       : pcre2-utf32-10.44-1.5.el10_2.x86_64                                                                                                                              10/265 
 DEBUG util.py:537:    Installing       : pcre2-utf16-10.44-1.5.el10_2.x86_64                                                                                                                              11/265 
 DEBUG util.py:537:    Installing       : libstdc++-devel-14.4.1-5.el10_3.alma.3.x86_64                                                                                                                    12/265 
-DEBUG util.py:537:    Installing       : kernel-headers-6.12.0-264.20.1.el10_3.x86_64                                                                                                                     13/265 
+DEBUG util.py:537:    Installing       : kernel-headers-6.12.0-264.21.1.el10_3.x86_64                                                                                                                     13/265 
 DEBUG util.py:537:    Installing       : libxcrypt-devel-4.4.36-10.el10.x86_64                                                                                                                            14/265 
 DEBUG util.py:537:    Installing       : glibc-devel-2.39-147.el10_3.alma.1.x86_64                                                                                                                        15/265 
 DEBUG util.py:537:    Installing       : gcc-14.4.1-5.el10_3.alma.3.x86_64                                                                                                                                16/265 
@@ -1966,7 +1922,7 @@ DEBUG util.py:537:    cpp-14.4.1-5.el10_3.alma.3.x86_64                         
 DEBUG util.py:537:    dbus-common-1:1.14.10-6.el10.noarch                          expat-2.7.3-2.el10_3.8.x86_64                                   gcc-14.4.1-5.el10_3.alma.3.x86_64                            
 DEBUG util.py:537:    gcc-c++-14.4.1-5.el10_3.alma.3.x86_64                        gcc-plugin-annobin-14.4.1-5.el10_3.alma.3.x86_64                glibc-devel-2.39-147.el10_3.alma.1.x86_64                    
 DEBUG util.py:537:    gnupg2-2.4.5-5.el10.x86_64                                   gnutls-3.8.10-5.el10_2.x86_64                                   groff-base-1.23.0-10.el10.x86_64                             
-DEBUG util.py:537:    kernel-headers-6.12.0-264.20.1.el10_3.x86_64                 libassuan-2.5.6-6.el10.x86_64                                   libgcrypt-1.11.0-7.el10_2.x86_64                             
+DEBUG util.py:537:    kernel-headers-6.12.0-264.21.1.el10_3.x86_64                 libassuan-2.5.6-6.el10.x86_64                                   libgcrypt-1.11.0-7.el10_2.x86_64                             
 DEBUG util.py:537:    libgpg-error-1.50-2.el10.x86_64                              libksba-1.6.7-2.el10.x86_64                                     libmpc-1.3.1-7.el10.x86_64                                   
 DEBUG util.py:537:    libseccomp-2.5.6-1.el10.x86_64                               libstdc++-devel-14.4.1-5.el10_3.alma.3.x86_64                   libxcrypt-devel-4.4.36-10.el10.x86_64                        
 DEBUG util.py:537:    libzstd-devel-1.5.5-9.el10.x86_64                            lmdb-libs-0.9.32-4.el10.x86_64                                  make-1:4.4.1-9.el10.x86_64                                   
@@ -2091,7 +2047,7 @@ DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'remount,priva
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', 'e1f89469a7a944b5a7756983cb203aa2', '-D', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/alma+epel-10-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', 'fed4d0290f404f5d9f7d5337a7cefa39', '-D', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/alma+epel-10-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:537:  gpg-pubkey-c2a1e572-668fe8ef
 DEBUG util.py:537:  gpg-pubkey-e37ed158-65785fa9
 DEBUG util.py:537:  libgcc-14.4.1-5.el10_3.alma.3.x86_64
@@ -2256,7 +2212,7 @@ DEBUG util.py:537:  yajl-2.1.0-25.el10.x86_64
 DEBUG util.py:537:  pcre2-utf32-10.44-1.5.el10_2.x86_64
 DEBUG util.py:537:  pcre2-utf16-10.44-1.5.el10_2.x86_64
 DEBUG util.py:537:  libstdc++-devel-14.4.1-5.el10_3.alma.3.x86_64
-DEBUG util.py:537:  kernel-headers-6.12.0-264.20.1.el10_3.x86_64
+DEBUG util.py:537:  kernel-headers-6.12.0-264.21.1.el10_3.x86_64
 DEBUG util.py:537:  libxcrypt-devel-4.4.36-10.el10.x86_64
 DEBUG util.py:537:  glibc-devel-2.39-147.el10_3.alma.1.x86_64
 DEBUG util.py:537:  gcc-14.4.1-5.el10_3.alma.3.x86_64
@@ -2531,7 +2487,7 @@ DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'remount,priva
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '98cea82783b4472393b5fce85650dfd1', '-D', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/alma+epel-10-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '022e61ef4d2443b7a0ce78ac612b8ea8', '-D', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/alma+epel-10-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:537:  gpg-pubkey-c2a1e572-668fe8ef
 DEBUG util.py:537:  gpg-pubkey-e37ed158-65785fa9
 DEBUG util.py:537:  libgcc-14.4.1-5.el10_3.alma.3.x86_64
@@ -2696,7 +2652,7 @@ DEBUG util.py:537:  yajl-2.1.0-25.el10.x86_64
 DEBUG util.py:537:  pcre2-utf32-10.44-1.5.el10_2.x86_64
 DEBUG util.py:537:  pcre2-utf16-10.44-1.5.el10_2.x86_64
 DEBUG util.py:537:  libstdc++-devel-14.4.1-5.el10_3.alma.3.x86_64
-DEBUG util.py:537:  kernel-headers-6.12.0-264.20.1.el10_3.x86_64
+DEBUG util.py:537:  kernel-headers-6.12.0-264.21.1.el10_3.x86_64
 DEBUG util.py:537:  libxcrypt-devel-4.4.36-10.el10.x86_64
 DEBUG util.py:537:  glibc-devel-2.39-147.el10_3.alma.1.x86_64
 DEBUG util.py:537:  gcc-14.4.1-5.el10_3.alma.3.x86_64
@@ -3001,16 +2957,16 @@ DEBUG util.py:717:  child environment: None
 DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'remount,private,rbind', '--target', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root/var/lib/mock/alma+epel-10-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8'} and shell False
 DEBUG util.py:688:  Child return code was: 0
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/alma+epel-10-x86_64/root/installation-homedir
-DEBUG package_manager.py:296:  ['/usr/bin/dnf-3', 'builddep', '--installroot', '/var/lib/mock/alma+epel-10-x86_64/root/', '--releasever', '10', '--setopt=deltarpm=False', '--setopt=allow_vendor_change=yes', '--allowerasing', '--disableplugin=local', '--disableplugin=spacewalk', '--disableplugin=versionlock', '/var/lib/mock/alma+epel-10-x86_64/root//builddir/build/SRPMS/nginx-1.30.8-1.alma10.src.rpm']
+DEBUG package_manager.py:296:  ['/usr/bin/dnf-3', 'builddep', '--installroot', '/var/lib/mock/alma+epel-10-x86_64/root/', '--releasever', '10', '--setopt=deltarpm=False', '--setopt=allow_vendor_change=yes', '--allowerasing', '--disableplugin=local', '--disableplugin=spacewalk', '--disableplugin=versionlock', '/var/lib/mock/alma+epel-10-x86_64/root//builddir/build/SRPMS/nginx-1.30.8-2.alma10.src.rpm']
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '6c4862e2b2bd4ee2b8cfeba7dc22fa5c', '-D', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/var/lib/mock/alma+epel-10-x86_64/root/installation-homedir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '--setenv=LC_MESSAGES=C.UTF-8', '/usr/bin/dnf-3', 'builddep', '--installroot', '/var/lib/mock/alma+epel-10-x86_64/root/', '--releasever', '10', '--setopt=deltarpm=False', '--setopt=allow_vendor_change=yes', '--allowerasing', '--disableplugin=local', '--disableplugin=spacewalk', '--disableplugin=versionlock', '/var/lib/mock/alma+epel-10-x86_64/root//builddir/build/SRPMS/nginx-1.30.8-1.alma10.src.rpm'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/var/lib/mock/alma+epel-10-x86_64/root/installation-homedir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'LC_MESSAGES': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '42290a8eae1d406b86caa6c3ca31281b', '-D', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/var/lib/mock/alma+epel-10-x86_64/root/installation-homedir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '--setenv=LC_MESSAGES=C.UTF-8', '/usr/bin/dnf-3', 'builddep', '--installroot', '/var/lib/mock/alma+epel-10-x86_64/root/', '--releasever', '10', '--setopt=deltarpm=False', '--setopt=allow_vendor_change=yes', '--allowerasing', '--disableplugin=local', '--disableplugin=spacewalk', '--disableplugin=versionlock', '/var/lib/mock/alma+epel-10-x86_64/root//builddir/build/SRPMS/nginx-1.30.8-2.alma10.src.rpm'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/var/lib/mock/alma+epel-10-x86_64/root/installation-homedir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'LC_MESSAGES': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:535:  No matches found for the following disable plugin patterns: local, spacewalk, versionlock
-DEBUG util.py:537:  AlmaLinux 10 - BaseOS                                                                                                                                        2.4 kB/s | 3.8 kB     00:01    
-DEBUG util.py:537:  AlmaLinux 10 - AppStream                                                                                                                                     2.4 kB/s | 3.8 kB     00:01    
-DEBUG util.py:537:  AlmaLinux 10 - CRB                                                                                                                                           2.3 kB/s | 3.8 kB     00:01    
-DEBUG util.py:537:  AlmaLinux 10 - Extras                                                                                                                                        2.2 kB/s | 3.3 kB     00:01    
-DEBUG util.py:537:  Extra Packages for Enterprise Linux 10 - x86_64                                                                                                              5.3 kB/s | 7.8 kB     00:01    
+DEBUG util.py:537:  AlmaLinux 10 - BaseOS                                                                                                                                        4.2 kB/s | 3.8 kB     00:00    
+DEBUG util.py:537:  AlmaLinux 10 - AppStream                                                                                                                                     4.1 kB/s | 3.8 kB     00:00    
+DEBUG util.py:537:  AlmaLinux 10 - CRB                                                                                                                                           4.0 kB/s | 3.8 kB     00:00    
+DEBUG util.py:537:  AlmaLinux 10 - Extras                                                                                                                                        3.2 kB/s | 3.3 kB     00:01    
+DEBUG util.py:537:  Extra Packages for Enterprise Linux 10 - x86_64                                                                                                              8.7 kB/s | 8.3 kB     00:00    
 DEBUG util.py:537:  mock-localrepo                                                                                                                                               1.5 MB/s | 1.5 kB     00:00    
 DEBUG util.py:537:  Package libzstd-devel-1.5.5-9.el10.x86_64 is already installed.
 DEBUG util.py:537:  Package modsecurity-3.0.16-1.el10.x86_64 is already installed.
@@ -3063,7 +3019,7 @@ DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'remount,priva
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', 'a16f9f2f231543158ce96a92a87b0ae9', '-D', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/alma+epel-10-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '9b711fccc17b46ae8e8349fb1910870d', '-D', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/alma+epel-10-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:537:  gpg-pubkey-c2a1e572-668fe8ef
 DEBUG util.py:537:  gpg-pubkey-e37ed158-65785fa9
 DEBUG util.py:537:  libgcc-14.4.1-5.el10_3.alma.3.x86_64
@@ -3228,7 +3184,7 @@ DEBUG util.py:537:  yajl-2.1.0-25.el10.x86_64
 DEBUG util.py:537:  pcre2-utf32-10.44-1.5.el10_2.x86_64
 DEBUG util.py:537:  pcre2-utf16-10.44-1.5.el10_2.x86_64
 DEBUG util.py:537:  libstdc++-devel-14.4.1-5.el10_3.alma.3.x86_64
-DEBUG util.py:537:  kernel-headers-6.12.0-264.20.1.el10_3.x86_64
+DEBUG util.py:537:  kernel-headers-6.12.0-264.21.1.el10_3.x86_64
 DEBUG util.py:537:  libxcrypt-devel-4.4.36-10.el10.x86_64
 DEBUG util.py:537:  glibc-devel-2.39-147.el10_3.alma.1.x86_64
 DEBUG util.py:537:  gcc-14.4.1-5.el10_3.alma.3.x86_64
@@ -3503,7 +3459,7 @@ DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'remount,priva
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', 'a87598a85b234a86bfdabab027dfec67', '-D', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/sh', '-c', "rpm -qa --root '/var/lib/mock/alma+epel-10-x86_64/root' --qf '%{nevra} %{buildtime} %{size} installed\\n'"] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', 'c2a4ca70272f4dea9fc07934b1b07acb', '-D', '/var/lib/mock/alma+epel-10-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--console=pipe', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/sh', '-c', "rpm -qa --root '/var/lib/mock/alma+epel-10-x86_64/root' --qf '%{nevra} %{buildtime} %{size} installed\\n'"] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:537:  gpg-pubkey-c2a1e572-668fe8ef 1720707311 0 installed
 DEBUG util.py:537:  gpg-pubkey-e37ed158-65785fa9 1702387625 0 installed
 DEBUG util.py:537:  libgcc-14.4.1-5.el10_3.alma.3.x86_64 1794473366 277132 installed
@@ -3668,7 +3624,7 @@ DEBUG util.py:537:  yajl-2.1.0-25.el10.x86_64 1782997828 88160 installed
 DEBUG util.py:537:  pcre2-utf32-10.44-1.5.el10_2.x86_64 1791882379 575352 installed
 DEBUG util.py:537:  pcre2-utf16-10.44-1.5.el10_2.x86_64 1791882379 604088 installed
 DEBUG util.py:537:  libstdc++-devel-14.4.1-5.el10_3.alma.3.x86_64 1794473366 16292429 installed
-DEBUG util.py:537:  kernel-headers-6.12.0-264.20.1.el10_3.x86_64 1795462079 7153658 installed
+DEBUG util.py:537:  kernel-headers-6.12.0-264.21.1.el10_3.x86_64 1795678557 7153658 installed
 DEBUG util.py:537:  libxcrypt-devel-4.4.36-10.el10.x86_64 1733850318 30995 installed
 DEBUG util.py:537:  glibc-devel-2.39-147.el10_3.alma.1.x86_64 1794412138 2350993 installed
 DEBUG util.py:537:  gcc-14.4.1-5.el10_3.alma.3.x86_64 1794473366 114845563 installed
